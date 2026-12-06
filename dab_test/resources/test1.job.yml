@@ -1,0 +1,6 @@
+resources:
+  jobs:
+    test1:
+      name: test1
+      queue:
+        enabled: true
